@@ -1,5 +1,8 @@
 # CRC
-Python crc skript
+
+> **EN:** Desktop tool (Python, PyQt5) for **cyclic redundancy check** coding: encode a bit string with a generator polynomial, decode it and detect transmission errors. Inputs are validated so only bits (and commas for the code) can be entered.
+
+Python CRC skript
 
 # Softwarové požiadavky
 
